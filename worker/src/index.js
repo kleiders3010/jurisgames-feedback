@@ -8,7 +8,7 @@ const MAX_MESSAGE = 4000; // what the person wrote
 const MAX_DETAILS = 32 * 1024; // the technical details, as JSON
 const PER_NET_DAY = 8; // reports per network per day
 const PER_DAY = 150; // reports per day in total, so a flood can't bury the inbox
-const APPS = new Set(["juntos", "ronda", "sumate", "tasks", "sobres", "qr", "ciclo", "papeles", "toma", "cada", "recorte", "firma", "graba", "pasa", "hoy"]);
+const APPS = new Set(["juntos", "ronda", "sumate", "tasks", "sobres", "qr", "ciclo", "papeles", "toma", "cada", "recorte", "firma", "graba", "pasa", "hoy", "olla"]);
 const KINDS = new Set(["bug", "idea", "other"]);
 const FROM = "feedback@jurisgames.com";
 
